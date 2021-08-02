@@ -1,0 +1,1 @@
+This tab shows the component markup including the tree of nested components.
