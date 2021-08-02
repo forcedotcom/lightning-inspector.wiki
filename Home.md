@@ -1,1 +1,1 @@
-# Welcome to the Lightning Inspector Wiki
+# Salesforce Lightning Inspector Chrome Extension
