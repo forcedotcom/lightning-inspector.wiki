@@ -31,14 +31,19 @@ The sidebar contains these sections:
 
 **Rerendered**—The number of times the component has been rerendered since you opened the Inspector. Changing properties on a component makes it dirty, which triggers a rerender. Rerendering can be an expensive operation, and you generally want to avoid it, if possible.
 
-**Attribute & Facet Value Provider**—The attribute value provider and facet value provider are usually the same component. If so, they are consolidated into one entry.'
+**Attribute & Facet Value Provider**—The attribute value provider and facet value provider are usually the same component. If so, they are consolidated into one entry.
 
 The attribute value provider is the component that provides attribute values for expressions. In the following example, the name attribute of `<c:myComponent>` gets its value from the `avpName` attribute of its attribute value provider.
+
+`<c:myComponent name="{!v.avpName}" />`
+
+The facet value provider is the value provider for facet attributes (attributes of type Aura.Component[]). The facet value provider can be different than the attribute value provider for the component. We won't get into that here as it's complicated! However, it's important to know that if you have expressions in facets, the expressions use the facet value provider instead of the attribute value provider.
+
 
 ### Attributes
 Shows the attribute values for a component. Use v.attributeName when you reference an attribute in an expression or code.
 
-### [[Super]]
+### ((Super))
 When a component extends another component, the sub component creates an instance of the super component during its creation. Each of these super components has their own set of properties. While a super component has its own attributes section, the super component only has a body attribute. All other attribute values are shared in the extension hierarchy.
 
 ### Model
