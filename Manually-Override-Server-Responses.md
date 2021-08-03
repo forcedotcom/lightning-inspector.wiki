@@ -11,6 +11,5 @@ The next time the same action is enqueued to be sent to the server, the framewor
 * Override the Result
 * Error Response Next Time
 * Drop the Action
-* Note
 
 **Note:** The same action means an action with the same name. The action parameters don't have to be identical.
