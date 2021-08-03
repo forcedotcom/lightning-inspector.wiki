@@ -6,7 +6,7 @@ This tab shows the component markup including the tree of nested components.
 Expand or collapse the component hierarchy by clicking a triangle at the start of a line.
 
 ## Refresh the Data
-The component tree is expensive to serialize, and doesn't respond to component updates. You must manually update the tree when necessary by scrolling to the top of the panel and clicking the Refresh Refresh icon icon.
+The component tree is expensive to serialize, and doesn't respond to component updates. You must manually update the tree when necessary by scrolling to the top of the panel and clicking the Refresh [[https://github.com/forcedotcom/lightning-inspector/blob/main/images/inspector_icon_refresh.png|alt=octocat]] icon.
 
 ## See More Details for a Component
 Click a node to see a sidebar with more details for that selected component. While you must manually refresh the component tree, the component details in the sidebar are automatically refreshed.
