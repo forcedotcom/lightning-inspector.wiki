@@ -21,7 +21,7 @@ The sidebar contains these sections:
 
 **Global ID**—The unique identifier for the component for the lifetime of the application
 
-**aura:id**—The local ID for the component, if it’s defined.
+**aura:id**—The local ID for the component, if it’s defined
 
 **IsRendered**—A component can be present in the component tree but not rendered in the app. The component is rendered when it's included in v.body or in an expression, such as `{!v.myCmp}`.
 
@@ -37,14 +37,14 @@ The attribute value provider is the component that provides attribute values for
 
 `<c:myComponent name="{!v.avpName}" />`
 
-The facet value provider is the value provider for facet attributes (attributes of type Aura.Component[]). The facet value provider can be different than the attribute value provider for the component. We won't get into that here as it's complicated! However, it's important to know that if you have expressions in facets, the expressions use the facet value provider instead of the attribute value provider.
+The facet value provider is the value provider for facet attributes (attributes of type `Aura.Component[]`). The facet value provider can be different than the attribute value provider for the component. We won't get into that here as it's complicated! However, it's important to know that if you have expressions in facets, the expressions use the facet value provider instead of the attribute value provider.
 
 
 ### Attributes
 Shows the attribute values for a component. Use v.attributeName when you reference an attribute in an expression or code.
 
 ### ((Super))
-When a component extends another component, the sub component creates an instance of the super component during its creation. Each of these super components has their own set of properties. While a super component has its own attributes section, the super component only has a body attribute. All other attribute values are shared in the extension hierarchy.
+When a component extends another component, the sub component creates an instance of the super component during its creation. Each of these super components has their own set of properties. While a super component has its own attributes section, the super component only has a `body` attribute. All other attribute values are shared in the extension hierarchy.
 
 ### Model
 Some components you see might have a Model section. Models are a deprecated feature and they are included simply for debugging purposes. Don't reference models or your code will break.
@@ -54,7 +54,7 @@ Click a component reference anywhere in the Inspector to generate a `$auraTemp` 
 
 [[https://github.com/forcedotcom/lightning-inspector/blob/main/images/inspector_console_auraTemp.png|alt=octocat]]
 
-These commands are useful to explore the component contents using the $auraTemp variable.
+These commands are useful to explore the component contents using the `$auraTemp` variable.
 
 `$auraTemp+""` Returns the component descriptor.
 
