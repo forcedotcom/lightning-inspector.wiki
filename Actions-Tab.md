@@ -13,9 +13,9 @@ To filter the list of actions, toggle the buttons related to the different actio
 * **Error**—Actions that returned a server error.
 * **Aborted**—Actions that were aborted.
 
-Enter a search string in the `Filter` field to match any substring.
+Enter a search string in the Filter field to match any substring.
 
-Invert the filter by starting the search string with !. For example, !aura returns all actions that don't contain the string `aura` and filters out many framework-level action.
+Invert the filter by starting the search string with `!`. For example, `!aura` returns all actions that don't contain the string `aura` and filters out many framework-level action.
 
 **See Also**
 
