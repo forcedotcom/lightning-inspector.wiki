@@ -19,7 +19,7 @@ By default, both application and component events are shown. You can hide or sho
 
 Enter a search string in the Filter field to match any substring.
 
-Invert the filter by starting the search string with !. For example, !aura returns all events that don’t contain the string aura.
+Invert the filter by starting the search string with `!`. For example, `!aura` returns all events that don’t contain the string `aura`.
 
 ## Show Unhandled Events
 Show events that are fired but are not handled. Unhandled events aren't listed by default but can be useful to see during development.
